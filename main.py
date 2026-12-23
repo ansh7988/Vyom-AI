@@ -234,4 +234,4 @@ while True:
 
         voice.speak(assistant_reply)
 
-#main.py save
+#main.py sav
